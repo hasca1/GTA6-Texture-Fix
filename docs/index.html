@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Texture Fix для VODKA — подгрузка текстур в GTA VI</title>
+<meta name="description" content="Бесплатная утилита для Windows. Сравни подгрузку текстур в GTA VI через VODKA с параметром LARP_DEFER_LISTS=0 и без него.">
+<style>
+*{box-sizing:border-box}body{margin:0;color:#f3f7ff;background:#080f1c;font:17px/1.58 'Segoe UI',system-ui,sans-serif}
+main{width:min(1120px,91%);margin:auto}a{color:#7eefda;text-underline-offset:4px}a:hover{color:white}header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+header{padding:24px 0}header a,header strong{font-size:15px;text-decoration:none;font-weight:650}header strong{display:flex;align-items:center;gap:12px}
+i{display:inline-block;width:24px;height:24px;background:linear-gradient(145deg,#8baeff,#6aebd1);mask:repeating-linear-gradient(90deg,black 0 6px,transparent 6px 9px),repeating-linear-gradient(black 0 6px,transparent 6px 9px);mask-composite:intersect}
+.hero{background:#0b1425;border-radius:20px;overflow:hidden;border:1px solid #263650}
+h1{margin:0;line-height:0}h1 img{width:100%;height:auto}p{color:#b9c9e2;margin:0 0 20px}
+.row{padding:24px 5.3% 40px;align-items:flex-start}.row>p{max-width:530px;font-size:19px;margin:0}.get{display:flex;flex-direction:column;align-items:center;gap:12px;font-size:15px}
+.btn{display:inline-flex;gap:14px;align-items:center;justify-content:center;padding:15px 26px;background:#6aebd1;color:#071521;font-size:18px;font-weight:750;border-radius:10px;text-decoration:none}.btn:hover{background:#b1ffed;color:#071521}
+.grid{display:grid;grid-template-columns:1fr 1.07fr;align-items:center;gap:6%;margin:60px 0}
+h2{font-size:clamp(28px,3vw,40px);line-height:1.13;letter-spacing:-.03em;margin:0 0 25px}
+ol{list-style:none;padding:0;counter-reset:n;margin:0}li{position:relative;padding-left:52px;color:#bfcee5;margin:18px 0;counter-increment:n}
+li:before{content:counter(n);position:absolute;left:0;top:0;width:33px;text-align:center;line-height:33px;border-radius:10px;color:#6aebd1;background:#112f36;font-weight:700}
+b{color:#f3f7ff}code{color:#9fe9df;overflow-wrap:anywhere;font-size:.92em}
+.screen{display:block;width:100%;border-radius:8px;box-shadow:0 18px 70px #0006}
+details{border-top:1px solid #28364d;padding:18px 0}summary{cursor:pointer;font-size:19px;font-weight:600}summary::marker{color:#6aebd1}
+details p{margin:14px 0 0;max-width:900px}footer{border-top:1px solid #28364d;color:#99aac5;font-size:14px;padding:24px 0 46px}
+@media(max-width:980px){.row>p{max-width:100%}.row{padding-top:8px}.grid{gap:4%}.get{align-items:flex-start}}
+@media(max-width:760px){.grid{display:flex;flex-direction:column;gap:24px;margin:36px 0}.row>p{font-size:16px}.row{padding:12px 6% 25px}h1 img{width:115%;max-width:none}.get,.btn{width:100%;align-items:center}.btn{padding:14px 4px;font-size:16px}header{padding:17px 0}summary{font-size:17px}li{font-size:16px;padding-left:43px}header a,header strong{font-size:14px}}
+</style></head>
+<body><main>
+<header><strong><i></i>Texture Fix 1.0</strong><a id="project" href="downloads/TextureFix-1.0.zip">Исходники в ZIP ↓</a></header>
+<section class="hero">
+<h1><img src="banner.svg" width="1200" height="360" alt="Texture Fix для GTA VI через VODKA. Подгрузка текстур на скорости"></h1>
+<div class="row"><p>Дороги и дома появляются с задержкой? Запусти VODKA с фиксом и сравни результат на том же маршруте. Утилита работает в Windows без установки.</p>
+<div class="get"><a class="btn" href="downloads/TextureFix.exe" download><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2v13m-6-6 6 6 6-6M3 16v5h18v-5"/></svg> Скачать TextureFix.exe</a>
+<a href="downloads/TextureFix-1.0.zip" download>ZIP с инструкцией и исходниками</a></div></div></section>
+<section class="grid"><div><h2>Как запустить</h2><ol>
+<li>Закрой GTA VI и лаунчер VODKA. Открой <b>TextureFix.exe</b>.</li>
+<li>Проверь путь. Если нужно, нажми <b>«Выбрать…»</b> и укажи свой <code>vodka-launcher.exe</code>.</li>
+<li>Выбери <b>«Запустить с фиксом»</b>, затем нажми <b>«Играть»</b> в лаунчере.</li>
+<li>Проверь подгрузку текстур и FPS. Для сравнения закрой игру и VODKA, снова открой утилиту и выбери <b>«Обычный запуск»</b>.</li>
+</ol></div><img class="screen" src="window.png" alt="Окно Texture Fix с примером пути к VODKA и кнопками запуска"></section>
+<details open><summary>Когда поможет фикс?</summary><p>Попробуй его, если на скорости не успевают загружаться текстуры. В <a href="https://github.com/skuza-oss/vodka/releases/tag/v0.7.6">VODKA 0.7.6</a> разработчики уже исправляли эту проблему. Результат зависит от ПК. Если FPS снизился, а разницы в подгрузке нет, оставь обычный запуск.</p></details>
+<details><summary>Что меняется на компьютере?</summary><p>Только для запускаемого процесса VODKA задаётся <code>LARP_DEFER_LISTS=0</code>. В обычном режиме программа убирает параметр из окружения нового процесса. Утилита не меняет настройки Windows, файлы игры или сохранения.</p></details>
+<details><summary>Как проверить файл?</summary><p>Утилита не подписана. SHA-256 файла TextureFix.exe — <code>1b3174446bee9d2c280c3007047b6ae9a8349fdf17d9e205f2559589352127b1</code>. Можно проверить <a href="downloads/TextureFix-1.0.zip">исходный код</a> и собрать программу самостоятельно, запустив <code>build.cmd</code> под Windows x64 с .NET Framework 4.x.</p></details>
+<footer><span>Неофициальная утилита. Игра и VODKA в комплект не входят.</span><a href="#project">Наверх ↑</a></footer>
+</main><script>
+const host = location.hostname.match(/^([a-z0-9-]+)\.github\.io$/i);
+const project = location.pathname.split('/')[1];
+if (host && /^[a-z0-9_.-]+$/i.test(project) && project !== "index.html") {
+  const link=document.getElementById("project");
+  link.href="https://github.com/"+host[1]+"/"+project;
+  link.textContent="Код на GitHub ↗";
+}
+</script></body></html>
+
+
