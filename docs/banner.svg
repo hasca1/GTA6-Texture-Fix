@@ -16,5 +16,4 @@
 <rect width="1200" height="360" fill="url(#fade)"/>
 <g font-family="Segoe UI,DejaVu Sans,sans-serif"><text x="66" y="94" fill="#6aebd1" font-size="24" font-weight="700" letter-spacing="4">GTA VI  /  VODKA</text>
 <text x="60" y="206" fill="#f3f7ff" font-size="94" letter-spacing="-1.5" font-weight="800">Texture <tspan fill="#6aebd1">Fix</tspan></text>
-<text x="65" y="275" fill="#c6d9f3" font-size="31">Подгрузка текстур на скорости</text></g></svg>
-
+<text x="65" y="275" fill="#c6d9f3" font-size="31">Texture streaming at speed</text></g></svg>

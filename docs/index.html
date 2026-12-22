@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="ru">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Texture Fix для VODKA — подгрузка текстур в GTA VI</title>
-<meta name="description" content="Бесплатная утилита для Windows. Сравни подгрузку текстур в GTA VI через VODKA с параметром LARP_DEFER_LISTS=0 и без него.">
+<title>Texture Fix for VODKA | GTA VI texture streaming</title>
+<meta name="description" content="Compare GTA VI texture loading while driving with two VODKA launch modes. Free portable Windows utility.">
 <style>
 *{box-sizing:border-box}body{margin:0;color:#f3f7ff;background:#080f1c;font:17px/1.58 'Segoe UI',system-ui,sans-serif}
 main{width:min(1120px,91%);margin:auto}a{color:#7eefda;text-underline-offset:4px}a:hover{color:white}header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
@@ -26,30 +26,20 @@ details p{margin:14px 0 0;max-width:900px}footer{border-top:1px solid #28364d;co
 @media(max-width:760px){.grid{display:flex;flex-direction:column;gap:24px;margin:36px 0}.row>p{font-size:16px}.row{padding:12px 6% 25px}h1 img{width:115%;max-width:none}.get,.btn{width:100%;align-items:center}.btn{padding:14px 4px;font-size:16px}header{padding:17px 0}summary{font-size:17px}li{font-size:16px;padding-left:43px}header a,header strong{font-size:14px}}
 </style></head>
 <body><main>
-<header><strong><i></i>Texture Fix 1.0</strong><a id="project" href="downloads/TextureFix-1.0.zip">Исходники в ZIP ↓</a></header>
+<header><strong><i></i>Texture Fix 1.0</strong><a id="project" href="https://github.com/hasca1/GTA6-Texture-Fix">Source on GitHub ↗</a></header>
 <section class="hero">
-<h1><img src="banner.svg" width="1200" height="360" alt="Texture Fix для GTA VI через VODKA. Подгрузка текстур на скорости"></h1>
-<div class="row"><p>Дороги и дома появляются с задержкой? Запусти VODKA с фиксом и сравни результат на том же маршруте. Утилита работает в Windows без установки.</p>
-<div class="get"><a class="btn" href="downloads/TextureFix.exe" download><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2v13m-6-6 6 6 6-6M3 16v5h18v-5"/></svg> Скачать TextureFix.exe</a>
-<a href="downloads/TextureFix-1.0.zip" download>ZIP с инструкцией и исходниками</a></div></div></section>
-<section class="grid"><div><h2>Как запустить</h2><ol>
-<li>Закрой GTA VI и лаунчер VODKA. Открой <b>TextureFix.exe</b>.</li>
-<li>Проверь путь. Если нужно, нажми <b>«Выбрать…»</b> и укажи свой <code>vodka-launcher.exe</code>.</li>
-<li>Выбери <b>«Запустить с фиксом»</b>, затем нажми <b>«Играть»</b> в лаунчере.</li>
-<li>Проверь подгрузку текстур и FPS. Для сравнения закрой игру и VODKA, снова открой утилиту и выбери <b>«Обычный запуск»</b>.</li>
-</ol></div><img class="screen" src="window.png" alt="Окно Texture Fix с примером пути к VODKA и кнопками запуска"></section>
-<details open><summary>Когда поможет фикс?</summary><p>Попробуй его, если на скорости не успевают загружаться текстуры. В <a href="https://github.com/skuza-oss/vodka/releases/tag/v0.7.6">VODKA 0.7.6</a> разработчики уже исправляли эту проблему. Результат зависит от ПК. Если FPS снизился, а разницы в подгрузке нет, оставь обычный запуск.</p></details>
-<details><summary>Что меняется на компьютере?</summary><p>Только для запускаемого процесса VODKA задаётся <code>LARP_DEFER_LISTS=0</code>. В обычном режиме программа убирает параметр из окружения нового процесса. Утилита не меняет настройки Windows, файлы игры или сохранения.</p></details>
-<details><summary>Как проверить файл?</summary><p>Утилита не подписана. SHA-256 файла TextureFix.exe — <code>1b3174446bee9d2c280c3007047b6ae9a8349fdf17d9e205f2559589352127b1</code>. Можно проверить <a href="downloads/TextureFix-1.0.zip">исходный код</a> и собрать программу самостоятельно, запустив <code>build.cmd</code> под Windows x64 с .NET Framework 4.x.</p></details>
-<footer><span>Неофициальная утилита. Игра и VODKA в комплект не входят.</span><a href="#project">Наверх ↑</a></footer>
-</main><script>
-const host = location.hostname.match(/^([a-z0-9-]+)\.github\.io$/i);
-const project = location.pathname.split('/')[1];
-if (host && /^[a-z0-9_.-]+$/i.test(project) && project !== "index.html") {
-  const link=document.getElementById("project");
-  link.href="https://github.com/"+host[1]+"/"+project;
-  link.textContent="Код на GitHub ↗";
-}
-</script></body></html>
-
-
+<h1><img src="banner.svg" width="1200" height="360" alt="Texture Fix for GTA VI and VODKA"></h1>
+<div class="row"><p>Do roads and buildings appear late when you drive fast? Launch VODKA with the fix and compare the same route. Runs on Windows without installation.</p>
+<div class="get"><a class="btn" href="https://github.com/hasca1/GTA6-Texture-Fix/releases/download/v1.0.0/TextureFix.exe">↓ Download TextureFix.exe</a>
+<a href="https://github.com/hasca1/GTA6-Texture-Fix/releases/tag/v1.0.0">Release notes and source code</a></div></div></section>
+<section class="grid"><div><h2>Quick start</h2><ol>
+<li>Close GTA VI and VODKA. Open <b>TextureFix.exe</b>. The app uses Russian labels.</li>
+<li>Check the path. Use the button next to it to select <code>vodka-launcher.exe</code> if needed.</li>
+<li>Click the <b>green button on the left</b> to launch with the fix, then select <b>Play</b> in VODKA.</li>
+<li>Check textures and FPS. Close the game and VODKA, reopen Texture Fix and use the <b>right button</b> for a normal launch. Drive the same route again.</li>
+</ol></div><img class="screen" src="window.png" alt="Texture Fix with the green fix button on the left and normal launch on the right"></section>
+<details open><summary>When should I use it?</summary><p>Try it if textures load late while driving. <a href="https://github.com/skuza-oss/vodka/releases/tag/v0.9.0">VODKA 0.9.0</a> already includes streaming improvements. The fix can lower FPS, so stick with normal launch if it does not help.</p></details>
+<details><summary>What changes on my PC?</summary><p>The fix sets <code>LARP_DEFER_LISTS=0</code> for one launch. Normal mode removes the variable from the new process. Windows settings, game files and saves stay unchanged.</p></details>
+<details><summary>How can I verify the download?</summary><p>The executable is unsigned. Review the <a href="https://github.com/hasca1/GTA6-Texture-Fix/blob/main/src/TextureFix.cs">source code</a> or build it with <code>src/build.cmd</code> on 64-bit Windows with .NET Framework 4.x.</p><p>SHA-256 for TextureFix.exe 1.0<br><code>1b3174446bee9d2c280c3007047b6ae9a8349fdf17d9e205f2559589352127b1</code></p></details>
+<footer><span>Unofficial utility. GTA VI and VODKA are not included.</span><a href="#project">Back to top ↑</a></footer>
+</main></body></html>

@@ -1,47 +1,46 @@
-![Texture Fix для GTA VI через VODKA. Подгрузка текстур на скорости](docs/banner.svg)
+![Texture Fix for GTA VI and VODKA](docs/banner.svg)
 
-# Texture Fix для VODKA
+# Texture Fix for VODKA
 
-Если на скорости дорога или здания в GTA VI появляются с задержкой, сравни два режима запуска. Texture Fix применяет параметр `LARP_DEFER_LISTS=0` на один запуск VODKA. Утилита не меняет файлы игры, сохранения и системные переменные Windows.
+Do roads and buildings appear late when you drive fast in GTA VI? This portable Windows utility lets you compare texture loading with and without deferred rendering lists on the same route.
 
-[![Скачать TextureFix.exe для Windows](docs/download.svg)](./docs/downloads/TextureFix.exe?raw=true)
+[![Download TextureFix.exe](docs/download.svg)](https://github.com/hasca1/GTA6-Texture-Fix/releases/download/v1.0.0/TextureFix.exe)
 
-**Windows · Версия 1.0 · 16,5 КБ · Без установки**  
-[ZIP с инструкцией и исходниками](./docs/downloads/TextureFix-1.0.zip?raw=true) · [Исходный код](./src/TextureFix.cs)
+**[Download the Windows app](https://github.com/hasca1/GTA6-Texture-Fix/releases/download/v1.0.0/TextureFix.exe)** · [Release notes](https://github.com/hasca1/GTA6-Texture-Fix/releases/tag/v1.0.0) · [Source code](src/TextureFix.cs)
 
-Если GitHub открыл страницу файла, нажми **Download raw file** (стрелка вниз).
+## Quick start
 
-## Как запустить
+The app uses Russian labels. The button positions below match the screenshot.
 
-1. Закрой GTA VI и все окна VODKA. Открой **TextureFix.exe**.
-2. Проверь путь. Если программа не нашла лаунчер, нажми **«Выбрать…»** и укажи свой `vodka-launcher.exe`. В той же папке должен быть `vodka.exe`.
-3. Нажми **«Запустить с фиксом»**, затем **«Играть»** в VODKA.
-4. Проедь по знакомому маршруту. Проверь, успевают ли загружаться дороги и дома, и сравни FPS.
+1. Close GTA VI and all VODKA windows. Run **TextureFix.exe**. No installation or administrator access is required.
+2. Check the launcher path. If needed, use **Browse** next to the path to select your installed `vodka-launcher.exe`. The same folder must contain `vodka.exe`.
+3. Click the **green button on the left** to launch with the fix, then click **Play** in VODKA.
+4. Drive a familiar route. Check when roads and buildings appear and note the frame rate.
+5. Close the game and VODKA, reopen Texture Fix and click the **right button** for a normal launch. Repeat the drive at the same speed.
 
-<img src="docs/window.png" width="620" alt="Окно Texture Fix с примером пути к VODKA и кнопками двух режимов запуска">
+<img src="docs/window.png" width="620" alt="Texture Fix 1.0 with the launcher path, the green fix button on the left and normal launch on the right">
 
-## Как сравнить и отменить
+## Should I use it every time?
 
-Закрой игру и лаунчер, снова открой Texture Fix и выбери **«Обычный запуск»**. Утилита запустит VODKA без `LARP_DEFER_LISTS`. Для повторного запуска с фиксом снова нажми первую кнопку.
+Only if it helps on your PC. [VODKA 0.7.6](https://github.com/skuza-oss/vodka/releases/tag/v0.7.6) and [0.9.0](https://github.com/skuza-oss/vodka/releases/tag/v0.9.0) improved streaming while driving. The workaround can reduce FPS. If you see no improvement, use normal launch. [Original discussion](https://github.com/skuza-oss/vodka/issues/2513)
 
-> [!NOTE]
-> В [VODKA 0.7.6](https://github.com/skuza-oss/vodka/releases/tag/v0.7.6) разработчики уже внесли изменения в подгрузку при быстрой езде. Если всё работает, оставь обычный запуск. На части ПК с фиксом может снизиться FPS. [Обсуждение проблемы](https://github.com/skuza-oss/vodka/issues/2513)
+## What changes?
 
-## Что делает программа
+The utility looks in `%LOCALAPPDATA%\VODKA`, then in its own folder. It does not save a custom path. It checks whether VODKA is running before starting the launcher.
 
-- Ищет лаунчер в `%LOCALAPPDATA%\VODKA`, затем рядом с собой. Выбранный вручную путь не сохраняется.
-- Проверяет, что VODKA закрыта, запускает выбранный файл из его папки и завершает работу. Не скачивает компоненты и не требует прав администратора.
-- Передача параметра проверена на тестовом процессе. Эффект в игре зависит от конфигурации ПК и версии VODKA.
+- **With fix** sets `LARP_DEFER_LISTS=0` for one launch.
+- **Normal** removes that variable from the new launcher's environment.
 
-## Проверка и сборка
+The utility exits after launch. It leaves Windows settings, game files and saves untouched. Parameter passing was tested with a test process. In-game results depend on your system.
 
-Программа не подписана. [Код на C#](src/TextureFix.cs) доступен для проверки. Для самостоятельной сборки скачай исходники и запусти [src/build.cmd](src/build.cmd) на 64-разрядной Windows с компилятором .NET Framework 4.x. Файл появится в папке `src`.
+## Verify or build
 
-**SHA-256 для TextureFix.exe версии 1.0**
+The executable is unsigned. To build it yourself, run [src/build.cmd](src/build.cmd) on 64-bit Windows with the .NET Framework 4.x compiler. The executable appears in the same folder.
+
+**SHA-256 for TextureFix.exe 1.0**
 
 ```text
 1b3174446bee9d2c280c3007047b6ae9a8349fdf17d9e205f2559589352127b1
 ```
 
-Неофициальная утилита. Игра и VODKA в комплект не входят.
-
+Unofficial utility. GTA VI and VODKA are required and are not included.
